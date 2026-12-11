@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Concrete Compressive Strength Prediction with an Artificial Neural Network"
+abstract: "A feed-forward neural network in PyTorch predicts concrete compressive strength (MPa) from eight mix and age features of the UCI Concrete Compressive Strength dataset."
+type: software
+authors:
+  - family-names: Bhandari
+    given-names: Aavash
+    affiliation: "Seoul Christian University"
+repository-code: "https://github.com/aavashbhandari778-tech/concrete-strength-ann-regression"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - machine-learning
+  - regression
+  - neural-network
+  - pytorch
